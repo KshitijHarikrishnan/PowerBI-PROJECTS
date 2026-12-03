@@ -7,7 +7,7 @@ A collection of interactive Power BI dashboards built to analyze business perfor
 ## 1. Prism Insurance — Policy & Claims Analytics
 **File:** `01 - Prism Insurance - Policy & Claims Analytics.pbix`
 
-![Prism Insurance Executive Overview](images/01 - PrismInsurance_Overview.png)
+![Prism Insurance Executive Overview](images/01-PrismInsurance_Overview.png)
 
 * **Objective:** Track policyholder demographics, active vs. inactive policy distribution, and claim settlement outcomes across policy types.
 * **Key Metrics & Insights:**
@@ -20,7 +20,7 @@ A collection of interactive Power BI dashboards built to analyze business perfor
 ## 2. Retail Sales & Profitability Analysis
 **File:** `02 - Retail Sales-Profitability Analysis.pbix`
 
-![Retail Sales Overview](images/02 - Retail_Sales_Overview.png)
+![Retail Sales Overview](images/02-Retail_Sales_Overview.png)
 
 * **Objective:** Evaluate multi-year revenue trends, promotional discount effectiveness, and product-level profit margins across cities.
 * **Key Metrics & Insights:**
@@ -33,7 +33,7 @@ A collection of interactive Power BI dashboards built to analyze business perfor
 ## 3. UPI Digital Payments & Transaction Analytics (2024)
 **File:** `03 - UPI Digital Payments & Transaction Analytics.pbix`
 
-![UPI Digital Payments Trends](images/03 - UPI-Payments_Trends.png)
+![UPI Digital Payments Trends](images/03-UPI-Payments_Trends.png)
 
 * **Objective:** Analyze monthly transaction volumes and account balances across banks, cities, devices, and payment methods in 2024.
 * **Key Metrics & Insights:**
